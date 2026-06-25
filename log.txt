@@ -1,0 +1,6 @@
+06-24 09:03:53.944  3535  3926 E OpenGLRenderer: JankTracker::calculateLegacyJank expectedDequeueDuration > 0 expectedDequeueDuration=1409386, DequeueBufferDuration=3861511, forgiveAmount=1409386, totalDuration=16651957
+06-24 09:11:31.027   806 30331 E _V_sensors-hal: handle_sns_std_sensor_event:44, win_orient_sample: ts=14514093354938 ns; value = 1.000000
+06-24 09:22:22.782 22973 27147 E OpenGLRenderer: JankTracker::calculateLegacyJank expectedDequeueDuration > 0 expectedDequeueDuration=2370078, DequeueBufferDuration=12701198, forgiveAmount=2370078, totalDuration=14093646
+06-24 15:18:08.823 14093 14093 E egram.messenge: Not starting debugger since process cannot load the jdwp agent.
+06-24 15:26:12.962  3059  3829 V _V_ProcCpuTracker: Stats added org.telegram.messenger pid=14093 uid=10217, rtime=488
+06-24 22:35:39.004 18575 18597 E OpenGLRenderer: JankTracker::calculateLegacyJank expectedDequeueDuration > 0 expectedDequeueDuration=431145, DequeueBufferDuration=4870781, forgiveAmount=431145, totalDuration=14093855
